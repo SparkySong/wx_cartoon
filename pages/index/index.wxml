@@ -1,0 +1,73 @@
+<view class="content">
+
+<input bindtap='search' class="search" type="text" placeholder="请输入动漫名称"/>
+<view>
+  <text class="dmj">动漫集</text>
+</view>
+</view>
+<view class="container">
+  <view class="page-body">
+    <scroll-view class="page-body">
+      <swiper class="body-pic" indicator-dots="true" autoplay="true" circular>
+        <swiper-item>
+          <image src="/images/1.jpg" mode="scaleToFill" />
+        </swiper-item>
+        <swiper-item>
+          <image src="/images/2.jpg" mode="scaleToFill" />
+        </swiper-item>
+        <swiper-item>
+          <image src="/images/7.jpg" mode="scaleToFill" />
+        </swiper-item>
+        <swiper-item>
+          <image src="/images/8.jpg" mode="scaleToFill" />
+        </swiper-item>
+        <swiper-item>
+          <image src="/images/9.jpg" mode="scaleToFill" />
+        </swiper-item>
+      </swiper>
+      <view class="nav_view">
+        <view class="classif_view"  data-eventid="{l1_id:'02',l2_id:'001',l3_id:'005'}">
+          <image mode="aspectFit" src="../../images/分类.png" bindtap="gotoclassfiy"></image>
+          <view class="classif_title">分类</view>
+        </view>
+        <view class="list_view" bindtap="listTap" data-eventid="{l1_id:'02',l2_id:'001',l3_id:'006'}">
+          <image mode="aspectFit" src="../../images/榜单.png"></image>
+          <view class="list_title">榜单</view>
+        </view>
+        <view class="end_view" bindtap="endTap" data-eventid="{l1_id:'02',l2_id:'001',l3_id:'010'}">
+          <image mode="aspectFit" src="../../images/完结.png"></image>
+          <view class="end_title">完结</view>
+        </view>
+      </view>
+      <view class="content-info-list">
+        <view class="list-title">热门推荐</view>
+        <view class="list-inner">
+          <view class="list-item">
+            <image src="/images/火影.jpg" bindtap="gotohuoying" />
+            <view>火影忍者</view>
+          </view>
+          <view class="list-item">
+            <image src="/images/柯南.jpg" bindtap="gotokenan" />
+            <view>名侦探柯南</view>
+          </view>
+          <view class="list-item">
+            <image src="/images/斗罗.jpg" bindtap="gotodouluo" />
+            <view>斗罗大陆</view>
+          </view>
+          <view class="list-item">
+            <image src="/images/秦时.jpg" bindtap="gotoqingshi" />
+            <view>秦时明月</view>
+          </view>
+          <view class="list-item">
+            <image src="/images/魔道.jpg" bindtap="gotomodao" />
+            <view>魔道祖师</view>
+          </view>
+          <view class="list-item">
+            <image src="/images/一人.jpg" bindtap="gotoyiren" />
+            <view>一人之下</view>
+          </view>
+        </view>
+      </view>
+    </scroll-view>
+  </view>
+</view>

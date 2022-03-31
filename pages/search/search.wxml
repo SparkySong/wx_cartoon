@@ -1,0 +1,15 @@
+<!--pages/search/search.wxml-->
+<view class="content">
+  <input bindtap='search' class="search" type="text" placeholder="请输入动漫名称" />
+  <text class="title">热门搜索</text>
+  <view class="tips">
+  <view  class="name" bindtap="goH"> 火影忍者 </view>
+  <view class="name" bindtap="goM"> 名侦探柯南 </view>
+  <view class="name" bindtap="goD"> 斗罗大陆 </view>
+  <view class="name" bindtap="goQ"> 秦时明月 </view>
+  <view class="name" bindtap="goMd"> 魔道祖师 </view>
+  <view class="name" bindtap="goY"> 一人之下 </view>
+  <view></view>
+  <view></view>
+</view>
+</view>

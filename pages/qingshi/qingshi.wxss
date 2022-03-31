@@ -1,0 +1,10 @@
+.content-info-list{
+  width: 750rpx;
+}
+.list-item{
+  width: 100vw;
+}
+.list-item image{
+  width: 400px;
+  height: 600px;
+}

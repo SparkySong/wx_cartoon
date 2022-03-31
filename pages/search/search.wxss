@@ -1,0 +1,33 @@
+/* pages/search/search.wxss */
+.content{
+  display: block;
+  padding:0 20px;
+  width: 100%;
+  box-sizing: border-box;
+}
+.search{
+  margin: 20px 0;
+  width: 60%;
+  border-radius: 20px 20px 20px 20px;
+  border: 2px solid #df808a;
+  height: 30px;
+}
+.title{
+  color: #d9868a;
+  font-size: 17px;
+}
+.tips{
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.tips .name{
+  width: fit-content;
+  border-radius:20px ;
+  background-color: #c4aca9;
+  padding: 5px 10px;
+  margin-bottom:15px;
+  color: #b82a31;
+  font-size: 14px;
+}

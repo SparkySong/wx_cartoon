@@ -1,0 +1,60 @@
+<view class="content">
+  <view class="bg">
+    <view class="head">
+      <view class="headIcon">
+        <!-- <image src="/images/kkx.jpg"></image> -->
+        <open-data class="ava" type="userAvatarUrl"></open-data>
+      </view>
+      <view class="login">
+        <view>昵称：卡卡西</view>
+        <view class="account">账号:1275033525</view>
+      </view>
+    </view>
+  </view>
+  <view class="hr"></view>
+  <view class="item">
+    <view class="img">
+      <image src="/images/xiugai.png"></image>
+    </view>
+    <view class="name"  bindtap="goLook">修改个人资料</view>
+  </view>
+  <view class="item">
+    <view class="img">
+      <image src="/images/chayue.png"></image>
+    </view>
+    <view class="name" bindtap="goZiliao">资料查阅</view>
+  </view>
+  <view class="line"></view>
+  <view class="item">
+    <view class="img">
+      <image src="/images/liulan.png"></image>
+    </view>
+    <view class="name" bindtap="goPicture">浏览记录</view>
+    <view class="detail">
+      <text class="count"></text>
+      <text></text>
+    </view>
+  </view>
+  <view class="line"></view>
+  <view class="item">
+    <view class="img">
+      <image src="/images/lianxi.png"></image>
+    </view>
+    <view class="name" bindtap="markphone">联系客服</view>
+    <view class="detail">
+      <text></text>
+    </view>
+  </view>
+  <view class="line"></view>
+  <view class="hr"></view>
+  <view class="item">
+    <view class="img">
+      <image src="/images/guanyu.png"></image>
+    </view>
+    <view class="name">关于我们</view>
+    <view class="detail">
+      <text></text>
+    </view>
+  </view>
+  <view class="line"></view>
+</view>
