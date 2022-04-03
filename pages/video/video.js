@@ -7,17 +7,17 @@ Page({
   
   data: {
     movieList:[{
-      create_time:'2022-4-1 20:25:23', title:'卡卡西',
-      src: 'http://wxsnsdy.tc.qq.com/105/20210/snsdyvideodownload?filekey=30280201010421301f0201690402534804102ca905ce620b1241b726bc41dcff44e00204012882540400&bizid=1023&hy=SH&fileparam=302c020101042530230204136ffd93020457e3c4ff02024ef202031e8d7f02030f42400204045a320a0201000400'
+      create_time:'2022-4-1 20:25:23', title:'火影忍者',
+      src: 'http://r9rkxbfor.hn-bkt.clouddn.com/1.mp4'
     },  {
       create_time:'2022-4-2 20:25:56', title:'带土',
-      src: 'http://wxsnsdy.tc.qq.com/105/20210/snsdyvideodownload?filekey=30280201010421301f0201690402534804102ca905ce620b1241b726bc41dcff44e00204012882540400&bizid=1023&hy=SH&fileparam=302c020101042530230204136ffd93020457e3c4ff02024ef202031e8d7f02030f42400204045a320a0201000400'
+      src: 'http://r9rkxbfor.hn-bkt.clouddn.com/2.mp4'
     },  {
       create_time:'2022-4-2 22:25:25', title:'蝎',
-      src: 'http://wxsnsdy.tc.qq.com/105/20210/snsdyvideodownload?filekey=30280201010421301f0201690402534804102ca905ce620b1241b726bc41dcff44e00204012882540400&bizid=1023&hy=SH&fileparam=302c020101042530230204136ffd93020457e3c4ff02024ef202031e8d7f02030f42400204045a320a0201000400'
+      src: 'http://r9rkxbfor.hn-bkt.clouddn.com/3.mp4'
     },  {
       create_time:'2022-4-3 05:22:33', title:'宇智波鼬',
-      src: 'http://wxsnsdy.tc.qq.com/105/20210/snsdyvideodownload?filekey=30280201010421301f0201690402534804102ca905ce620b1241b726bc41dcff44e00204012882540400&bizid=1023&hy=SH&fileparam=302c020101042530230204136ffd93020457e3c4ff02024ef202031e8d7f02030f42400204045a320a0201000400'
+      src: 'http://r9rkxbfor.hn-bkt.clouddn.com/4.mp4'
     }]    
 
   },
