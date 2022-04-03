@@ -92,6 +92,12 @@ page {
 .content-info-list>.list-inner>.list-item{
   flex:1;
 }
+.content-info-list>.list-inner .name1{
+ text-align: center;
+ margin-bottom: 5px;
+ margin-top: 5px;
+}
+
 .content-info-list>.list-inner>.list-item>image{
   display: block;
   width: 200rpx;

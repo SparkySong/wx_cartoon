@@ -1,0 +1,26 @@
+/* packageA/sort/sort.wxss */
+
+.page {
+  height: 100vh;
+  background-image: linear-gradient(to bottom, red, green 20%, orange 80%, blue);
+  background-image:
+    linear-gradient(to bottom, cyan, transparent),
+    linear-gradient(225deg, magenta, transparent),
+    linear-gradient(45deg, yellow, transparent);
+}
+
+.box {
+  padding-top: 50px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+
+}
+
+.item {
+  width: 33%;
+  height: 100px;
+  text-align: center;
+  font-size: 18px;
+  color: #560158;
+}

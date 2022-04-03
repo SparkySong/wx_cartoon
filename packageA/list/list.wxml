@@ -1,0 +1,37 @@
+<!--packageA/list/list.wxml-->
+<view class="title">排行榜</view>
+<view class="row"  bindtap="go1">
+  <image class="img" src="../images/斗罗大陆.jpg"></image>
+  <view>斗罗大陆</view>
+  <image class="top" src="../images/one.png"></image>
+</view>
+<view class="row" bindtap="go2" >
+  <image class="img"  src="../images/火影忍者.jpg"></image>
+  <view>火影忍者</view>
+  <image class="top" src="../images/two.png"></image>
+</view>
+<view class="row" bindtap="go3" >
+  <image class="img" src="../images/一人之下.jpg"></image>
+  <view>一人之下</view>
+  <image class="top" src="../images/three.png"></image>
+</view>
+<view class="row1" bindtap="go4" >
+  <image class="img img1" src="../images/秦时明月.jpg"></image>
+  <view>秦时明月</view>
+</view>
+<view class="row1" bindtap="go5" >
+  <image class="img img1" src="../images/魔道祖师.jpg"></image>
+  <view>魔道祖师</view>
+</view>
+<view class="row1" bindtap="go6" >
+  <image class="img img1" src="../images/名侦探柯南.jpg"></image>
+  <view>名侦探柯南</view>
+</view>
+<view class="row1" bindtap="go7" >
+  <image class="img img1" src="../images/斗破苍穹.jpg"></image>
+  <view>斗破苍穹</view>
+</view>
+<view class="row1" bindtap="go8" >
+  <image class="img img1" src="../images/蜡笔小新.jpg"></image>
+  <view>蜡笔小新</view>
+</view>

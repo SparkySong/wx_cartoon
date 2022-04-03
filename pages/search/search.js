@@ -7,9 +7,14 @@ Page({
   data: {
 
   },
+  goX(){
+    wx.navigateTo({
+      url: '../../packageA/xiaoxin/xiaoxin',
+    })
+  },
   goH(){ //火影忍者
     wx.navigateTo({
-      url: '../../pages/huoying/huoying',
+      url: '../../packageA/huoying/huoying',
     })
     wx.setNavigationBarTitle({
       title: '火影忍者'
@@ -17,7 +22,7 @@ Page({
   },
   goM(){ //名侦探柯南
     wx.navigateTo({
-      url: '../../pages/kenan/kenan',
+      url: '../../packageA/kenan/kenan',
     })
     wx.setNavigationBarTitle({
       title: '名侦探柯南'
@@ -25,7 +30,7 @@ Page({
   },
   goD(){  //斗罗大陆
     wx.navigateTo({
-      url: '../../pages/douluo/douluo',
+      url: '../../packageA/douluo/douluo',
     })
     wx.setNavigationBarTitle({
       title: '斗罗大陆'
@@ -33,7 +38,7 @@ Page({
   },
   goQ(){//秦时明月
     wx.navigateTo({
-      url: '../../pages/qingshi/qingshi',
+      url: '../../packageA/qingshi/qingshi',
     })
     wx.setNavigationBarTitle({
       title: '秦时明月'
@@ -41,7 +46,7 @@ Page({
   },
   goMd(){//魔道祖师
     wx.navigateTo({
-      url: '../../pages/modao/modao',
+      url: '../../packageA/modao/modao',
     })
     wx.setNavigationBarTitle({
       title: '魔道祖师'
@@ -49,7 +54,7 @@ Page({
   },
   goY(){//一人之下
     wx.navigateTo({
-      url: '../../pages/huoying/huoying',
+      url: '../../packageA/huoying/huoying',
     })
     wx.setNavigationBarTitle({
       title: '一人之下'

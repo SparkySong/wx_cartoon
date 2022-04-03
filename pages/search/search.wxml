@@ -9,6 +9,7 @@
   <view class="name" bindtap="goQ"> 秦时明月 </view>
   <view class="name" bindtap="goMd"> 魔道祖师 </view>
   <view class="name" bindtap="goY"> 一人之下 </view>
+  <view class="name" bindtap="goX"> 蜡笔小新 </view>
   <view></view>
   <view></view>
 </view>

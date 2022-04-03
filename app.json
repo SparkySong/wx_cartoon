@@ -1,18 +1,31 @@
 {
   "pages": [
-   
     "pages/index/index",
     "pages/picture/picture",
     "pages/video/video",
     "pages/mine/mine",
-    "pages/huoying/huoying",
-    "pages/kenan/kenan",
-    "pages/douluo/douluo",
-    "pages/qingshi/qingshi",
-    "pages/modao/modao",
-    "pages/yiren/yiren",
+ 
     "pages/search/search"
  
+  ],
+  "subpackages": [
+    {
+      "root": "packageA",
+      "pages": [
+        "huoying/huoying",
+        "kenan/kenan",
+        "douluo/douluo",
+        "qingshi/qingshi",
+        "modao/modao",
+        "yiren/yiren",
+        "doupo/doupo",
+        "xiaoxin/xiaoxin",
+        "top/top",
+        "sort/sort",
+        "list/list",
+        "entList/entList"
+      ]
+    }
   ],
   "window": {
     "backgroundTextStyle": "light",
@@ -29,25 +42,25 @@
         "pagePath": "pages/index/index",
         "text": "首页",
         "iconPath": "/images/3.png",
-        "selectedIconPath": "/images/3'.png"
+        "selectedIconPath": "/images/3.png"
       },
       {
         "pagePath": "pages/picture/picture",
         "text": "图库",
         "iconPath": "/images/5.png",
-        "selectedIconPath": "/images/5'.png"
+        "selectedIconPath": "/images/5.png"
       },
       {
         "pagePath": "pages/video/video",
         "text": "小视频",
         "iconPath": "/images/4.png",
-        "selectedIconPath": "/images/4'.png"
+        "selectedIconPath": "/images/4.png"
       },
       {
         "pagePath": "pages/mine/mine",
         "text": "个人中心",
         "iconPath": "/images/6.png",
-        "selectedIconPath": "/images/6'.png"
+        "selectedIconPath": "/images/6.png"
       }
     ]
   },

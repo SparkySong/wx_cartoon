@@ -26,7 +26,7 @@ Page({
   },
   goLook(){
  wx.navigateTo({
-   url: '../../pages/top/top',
+   url: '../../packageA/top/top',
  })
  wx.setNavigationBarTitle({
   title: '个人资料'

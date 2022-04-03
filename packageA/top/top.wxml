@@ -1,0 +1,38 @@
+<!--pages/top/top.wxml-->
+<view class="title">个人资料</view>
+
+<view class="container">
+<view class='Top'>
+  <open-data  class='Top-background' type="userAvatarUrl"></open-data>
+
+<view class='Top-right Top-View'>
+<view>姓名：蜡笔小新</view>
+<!-- 点击事件 -->
+<view >手机：18866667777
+</view>
+<view>邮箱:18877888@163.com</view>
+</view>
+</view>
+<view class='main'>
+<navigator url='../basicsituation/index' class='main-to'>
+<view class='main-view'>
+<view class='main-view-item' hover-class="main-view-item-hover">--基本情况--</view>
+</view>
+</navigator>
+<navigator url='../experience/index' class='main-to'>
+<view class='main-view'>
+<view class='main-view-item' hover-class="main-view-item-hover">--学习经历--</view> 
+</view>
+</navigator>
+<navigator url='../skill/index' class='main-to'>
+<view class='main-view'>
+<view class='main-view-item' hover-class="main-view-item-hover">--特点擅长--</view> 
+</view>
+</navigator>
+<navigator url='../reward/index' class='main-to'>
+<view class='main-view'>
+<view class='main-view-item' hover-class="main-view-item-hover">--获奖奖励--</view> 
+</view>
+</navigator>
+</view>
+</view>

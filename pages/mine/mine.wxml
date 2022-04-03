@@ -6,7 +6,7 @@
         <open-data class="ava" type="userAvatarUrl"></open-data>
       </view>
       <view class="login">
-        <view>昵称：卡卡西</view>
+        <view>蜡笔小新</view>
         <view class="account">账号:1275033525</view>
       </view>
     </view>
@@ -16,7 +16,7 @@
     <view class="img">
       <image src="/images/xiugai.png"></image>
     </view>
-    <view class="name"  bindtap="goLook">修改个人资料</view>
+    <view class="name"  bindtap="goLook">个人资料</view>
   </view>
   <view class="item">
     <view class="img">
